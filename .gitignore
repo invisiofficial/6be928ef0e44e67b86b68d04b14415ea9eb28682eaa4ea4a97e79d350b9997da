@@ -1,0 +1,9 @@
+.venv
+
+*.zip
+*.md
+*.jpg
+*.txt
+*.py
+*.png
+*.pdf
